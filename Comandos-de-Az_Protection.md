@@ -27,7 +27,7 @@ El comando entrega un estandarte especial al jugador indicado; no crea una regi�
 
 ## Consultar visualmente el área
 
-No necesitas un comando: **clic derecho con la mano principal** sobre un estandarte de protección colocado para mostrar su perímetro verde durante unos 10 segundos. Es visible únicamente para el jugador que interactúa.
+No necesitas un comando: **clic derecho con la mano principal** sobre un estandarte de protección colocado para mostrar su perímetro rojo durante unos 20 segundos. Es visible únicamente para el jugador que interactúa.
 
 ## Regiones
 
