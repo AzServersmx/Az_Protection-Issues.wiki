@@ -34,7 +34,7 @@ El contorno se muestra a una sola altura, un bloque por encima de la base del es
 1. Se entrega el estandarte con el método de preferencia al jugador.
 2. El jugador lo coloca sobre el suelo en un área disponible.
 3. Az_Protection crea la región y asigna como propietario al jugador que colocó el estandarte.
-4. El propietario puede retirar el estandarte directamente para eliminar la región. En supervivencia recupera un estandarte reutilizable.
+4. El propietario puede retirar el estandarte directamente para eliminar la región. En supervivencia podrá recuperar el estandarte.
 
 ## Compatibilidad y soporte
 
