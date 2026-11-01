@@ -25,13 +25,13 @@ Todas las regiones abarcan la altura completa del mundo. El estandarte debe colo
 
 ## Visualizar los límites de una protección
 
-Haz **clic derecho con la mano principal** sobre un estandarte de Az_Protection ya colocado. Verás un **contorno horizontal verde** con partículas que señala los límites de su región durante aproximadamente **10 segundos**. No necesitas ser el propietario para verlo. La visualización no cambia bloques ni regiones.
+Haz **clic derecho con la mano principal** sobre un estandarte de Az_Protection ya colocado. Verás un **contorno horizontal rojo** con partículas que señala los límites de su región durante aproximadamente **20 segundos**. No necesitas ser el propietario para verlo. La visualización no cambia bloques ni regiones.
 
 El contorno se muestra a una sola altura, un bloque por encima de la base del estandarte; no crea paredes ni columnas. En protecciones grandes, la distancia de renderizado y el terreno pueden impedir ver todo el borde desde un único punto.
 
 ## Uso básico
 
-1. Un administrador entrega el estandarte con `/azprotection give <jugador> <tipo>`.
+1. Se entrega el estandarte con con el método de preferencia al jugador.
 2. El jugador lo coloca sobre el suelo en un área disponible.
 3. Az_Protection crea la región y asigna como propietario al jugador que colocó el estandarte.
 4. El propietario puede retirar el estandarte directamente para eliminar la región. En supervivencia recupera un estandarte reutilizable.
