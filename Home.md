@@ -3,6 +3,7 @@
 **Az_Protection 1.0.0** es un plugin de AZ Servers para proteger terrenos de Minecraft mediante estandartes especiales. Coloca un estandarte sobre el suelo y se creará una región protegida.
 
 ![alt](https://raw.githubusercontent.com/AzServersmx/Az_Protection-Issues/refs/heads/main/Az_Protection_%20Protección%20de%20zonas.png)
+
 ## Documentación
 
 - [Instalación](Instalación)
