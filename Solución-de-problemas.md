@@ -8,9 +8,9 @@ Comprueba que sea un estandarte especial entregado por Az_Protection y que se co
 
 Comprueba que WorldEdit y WorldGuard estén habilitados. Revisa la consola por si hay errores de guardado o acceso a los datos de regiones. Una colocación rechazada no debería consumir el estandarte en supervivencia.
 
-## No veo el contorno verde
+## No veo el contorno rojo
 
-Haz clic derecho con la **mano principal** sobre un estandarte especial **ya colocado**. Los estandartes normales no muestran perímetro. El efecto dura unos 10 segundos y solo lo ve quien hace clic. Revisa distancia de partículas, configuración gráfica, terreno y distancia de renderizado; en regiones grandes puede no verse todo desde el centro. Si la región ya no existe o se perdió el vínculo, la visualización no puede continuar.
+Haz clic derecho con la **mano principal** sobre un estandarte especial **ya colocado**. Los estandartes normales no muestran perímetro. El efecto dura unos 20 segundos y solo lo ve quien hace clic. Revisa distancia de partículas, configuración gráfica, terreno y distancia de renderizado; en regiones grandes puede no verse todo desde el centro. Si la región ya no existe o se perdió el vínculo, la visualización no puede continuar.
 
 ## No puedo retirar un estandarte
 
