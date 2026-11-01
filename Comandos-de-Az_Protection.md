@@ -33,6 +33,6 @@ No necesitas un comando: **clic derecho con la mano principal** sobre un estanda
 
 Las regiones nuevas usan nombres basados en la categoría y coordenadas, por ejemplo `inicial_x10_y64_z20`. Los prefijos son `inicial`, `comun`, `especial`, `rara`, `epica` y `leyenda`.
 
-WorldGuard permite consultar las regiones con sus propios comandos, por ejemplo `/rg list`. Esos comandos pertenecen a WorldGuard, no a Az_Protection.
+WorldGuard permite consultar las regiones con sus propios comandos, por ejemplo `/rg list`. Esos comandos pertenecen a WorldGuard, no a Az_Protection, para mas información sobre como gestionar los permisos de WorldGuard consulta su wiki oficial.
 
 [Volver al inicio](Home)
